@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinesh Kumar - Resume</title>
+</head>
+
+<body>
+
+    <header>
+        <center>
+            <h1>DINESH KUMAR</h1>
+            <h3>Front-End Developer | Technical Trainer | GenAI Application Trainer</h3>
+            <p>
+                Bangalore, India<br>
+                Email: sdineshkumaran99@gmail.com<br>
+                Phone: +91-7094945047
+            </p>
+            <hr>
+        </center>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>PROFESSIONAL SUMMARY</h2>
+            <p>
+                Big Data Technical Trainer and Developer with experience
+                in delivering industry-oriented technical training and
+                hands-on learning programs. Specialized in Apache Hadoop,
+                HDFS, MapReduce, Apache Spark, PySpark, SQL and data
+                processing concepts.
+            </p>
+            <p>
+                Experienced in instructor-led training, live coding,
+                laboratory exercises, technical bootcamps and
+                placement-oriented programs. Skilled in guiding students
+                through real-world projects, programming and
+                problem-solving activities.
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>TECHNICAL SKILLS</h2>
+
+            <h3>Big Data Technologies</h3>
+            <ul>
+                <li>Apache Hadoop</li>
+                <li>HDFS</li>
+                <li>MapReduce</li>
+                <li>YARN</li>
+                <li>Distributed Computing</li>
+            </ul>
+
+            <h3>Apache Spark</h3>
+            <ul>
+                <li>Apache Spark</li>
+                <li>PySpark</li>
+                <li>Spark SQL</li>
+                <li>RDDs and DataFrames</li>
+                <li>Data Transformations</li>
+            </ul>
+
+            <h3>Programming Languages</h3>
+            <ul>
+                <li>C Programming</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>Data Structures and Algorithms</li>
+            </ul>
+
+            <h3>Web Development</h3>
+            <ul>
+                <li>HTML5 and CSS3</li>
+                <li>Bootstrap</li>
+                <li>Angular</li>
+                <li>React</li>
+                <li>Node.js and Express.js</li>
+                <li>REST API Development</li>
+            </ul>
+
+            <h3>Database Technologies</h3>
+            <ul>
+                <li>MySQL</li>
+                <li>MongoDB</li>
+                <li>SQL Queries and Joins</li>
+            </ul>
+
+            <h3>Cloud and Tools</h3>
+            <ul>
+                <li>AWS Fundamentals</li>
+                <li>Docker Fundamentals</li>
+                <li>Git and GitHub</li>
+                <li>Swagger</li>
+                <li>Jupyter Notebook</li>
+                <li>Generative AI</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>PROFESSIONAL EXPERIENCE</h2>
+
+            <h3>Technical Trainer / Big Data Technical Trainer</h3>
+            <p><strong>Freelance / Training Organizations</strong></p>
+            <ul>
+                <li>Conduct technical training in programming and
+                    industry-oriented technologies.</li>
+                <li>Deliver hands-on training in Hadoop, Spark,
+                    PySpark and SQL.</li>
+                <li>Train students in Python, Java, C and DSA.</li>
+                <li>Conduct live coding sessions and practical
+                    laboratory exercises.</li>
+                <li>Guide students through real-time projects
+                    and technical assignments.</li>
+                <li>Conduct mock interviews and placement preparation.</li>
+                <li>Develop training materials and structured curricula.</li>
+            </ul>
+
+            <h3>MEAN Stack Developer</h3>
+            <p><strong>HCL Technologies | 2020 – 2022</strong></p>
+            <ul>
+                <li>Developed responsive web applications using
+                    MongoDB, Express.js, Angular and Node.js.</li>
+                <li>Built reusable UI components using Angular,
+                    HTML5, CSS3 and JavaScript.</li>
+                <li>Integrated REST APIs and database-driven features.</li>
+                <li>Performed debugging, testing and application
+                    optimization.</li>
+                <li>Used Git and GitHub for source-code management.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>BIG DATA TRAINING EXPERTISE</h2>
+
+            <h3>Hadoop Ecosystem</h3>
+            <ul>
+                <li>Big Data Fundamentals</li>
+                <li>Hadoop Architecture</li>
+                <li>HDFS Architecture</li>
+                <li>NameNode and DataNode</li>
+                <li>YARN Resource Management</li>
+                <li>MapReduce Programming</li>
+            </ul>
+
+            <h3>Apache Spark and PySpark</h3>
+            <ul>
+                <li>Spark Architecture</li>
+                <li>RDD Creation and Processing</li>
+                <li>DataFrame Operations</li>
+                <li>Spark SQL Queries</li>
+                <li>Data Cleaning and Transformation</li>
+                <li>Data Processing Pipelines</li>
+            </ul>
+
+            <h3>SQL and Data Management</h3>
+            <ul>
+                <li>SQL Fundamentals</li>
+                <li>Joins and Subqueries</li>
+                <li>Aggregate Functions</li>
+                <li>Window Functions</li>
+                <li>Data Modelling</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>PROJECT-BASED TRAINING</h2>
+            <ul>
+                <li>Log File Analysis using Hadoop</li>
+                <li>Distributed Word Count using MapReduce</li>
+                <li>Large Dataset Processing using Apache Spark</li>
+                <li>Sales Data Analysis using PySpark</li>
+                <li>Customer Data Cleansing and Transformation</li>
+                <li>E-commerce Data Analytics using Spark SQL</li>
+                <li>ETL Pipeline Development using PySpark</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>ACHIEVEMENTS</h2>
+            <ul>
+                <li>Trained 5,000+ students across engineering institutions.</li>
+                <li>Conducted 60+ technical bootcamps.</li>
+                <li>Delivered 7-day, 15-day and 30-day training programs.</li>
+                <li>Conducted programming, DSA and Full Stack training.</li>
+                <li>Experienced in placement-oriented technical training.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>EDUCATION</h2>
+
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p>Anna University</p>
+
+            <h3>Bachelor of Engineering (B.E.)</h3>
+            <p>Computer Science and Engineering</p>
+            <p>Muthayammal Engineering College</p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>PROFESSIONAL STRENGTHS</h2>
+            <ul>
+                <li>Technical Communication</li>
+                <li>Student Mentoring</li>
+                <li>Curriculum Development</li>
+                <li>Live Coding and Demonstrations</li>
+                <li>Project-Based Learning</li>
+                <li>Problem Solving</li>
+                <li>Interview and Placement Preparation</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <footer>
+            <h2>DECLARATION</h2>
+            <p>
+                I hereby declare that the information provided above
+                is true and correct to the best of my knowledge.
+            </p>
+            <p>
+                <strong>Place:</strong> Bangalore
+            </p>
+            <p>
+                <strong>Signature:</strong> Dinesh Kumar
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
